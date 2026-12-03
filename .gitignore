@@ -1,0 +1,7 @@
+aptos/
+cache_*/
+results/
+results.zip
+kaggle.json
+__pycache__/
+.ipynb_checkpoints/
